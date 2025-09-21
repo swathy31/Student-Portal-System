@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register - Student Portal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1 class="portal-title">Student Registration</h1>
+
+  <div class="container">
+    <div class="front">
+      <h2>Register New Student</h2>
+      <form action="/register" method="POST">
+        <!-- Name -->
+        <input type="text" name="name" placeholder="Full Name" required><br>
+
+        <!-- Roll Number -->
+        <input type="text" name="rollno" placeholder="Roll Number" required><br>
+
+        <!-- Email -->
+        <input type="email" name="email" placeholder="Email" required><br>
+
+        <!-- Password -->
+        <input type="password" name="password" placeholder="Password" required><br>
+
+        
+
+
+        <!-- Course -->
+        <select name="course" required>
+          <option value="" disabled selected>Select Course</option>
+          <option value="MCA">MCA</option>
+          <option value="MBA">MBA</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="M.Tech">M.Tech</option>
+        </select><br>
+
+        <!-- Skills -->
+        <input type="text" name="skills" placeholder="Skills" required><br>
+
+        <!-- City -->
+        <input type="text" name="city" placeholder="City" required><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Register</button>
+      </form>
+
+      <p class="swap-link">
+        Already have an account? <a href="{{ url_for('home') }}">Login Here</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
